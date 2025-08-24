@@ -38,8 +38,8 @@ Refer to the core/config.py file for a full list of variables which can be manag
  Named versions should be pinned for your regular usage.
  Feedback/testing is always welcome
 
-docker run -p 8880:8880 ghcr.io/remsky/kokoro-fastapi-cpu:latest # CPU, or:
-docker run --gpus all -p 8880:8880 ghcr.io/remsky/kokoro-fastapi-gpu:latest  #NVIDIA GPU
+docker run -p 8880:8880 ghcr.io/grahamar/kokoro-fastapi-cpu:latest # CPU, or:
+docker run --gpus all -p 8880:8880 ghcr.io/grahamar/kokoro-fastapi-gpu:latest  #NVIDIA GPU
 ```
 
 
